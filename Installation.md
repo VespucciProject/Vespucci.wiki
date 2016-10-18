@@ -1,8 +1,12 @@
+## Downloading Vespucci
 Installing Vespucci requires first going to the website, vespucciproject.org, and downloading the file containing the program.
 
 ![Vespucci-InstallWebPage](http://vespucciproject.org/Vespucci-docs/img/Install1.png)
 
 Selecting the above option allows one to select the desired operating system, after which a file will be downloaded.
+
+### Automated Windows Builds
+The latest automated Windows build can be found [here](https://ci.appveyor.com/project/dpfoose/vespucci/build/artifacts)
 
 ### Windows
 If on Windows, a ZIP file will be downloaded. This file must be extracted before use. It can be extracted anywhere.
