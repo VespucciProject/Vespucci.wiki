@@ -21,7 +21,7 @@ EMF files look really spiffy in Office, especially when you make them drawing ob
 
 Choose a format supporting transparency when you intend to use the image against a non-white background.
 
-There is no compelling reason to use JPEG, GIF or BMP for this kind of image in <current year>, but you can if you want.
+There is no compelling reason to use JPEG, GIF or BMP for this kind of image in \<current year\>, but you can if you want.
 
 ### Adding Scale Bars
 To add a scale bar to an image, select "Add Scale Bar" from the Display menu. You will be presented with a dialog allowing you to specify the color, font, size, units and position of your scale bar. Unfortunately, you cannot undo this, but creating a map in Vespucci is trivial.
