@@ -12,7 +12,7 @@ This should then cause all spectra to be normalized, as seen below.
 
 ![Vespucci-NormalizeShow](http://vespucciproject.org/Vespucci-docs/img/Normalize3.png)
 
-### Normalization Methods ###
+## Normalization Methods
 Vespucci supports 9 types of normalization: Min/Max, Unit Length, Unit Area, Z-score, Standard Normal Variate, Peak Intensity, Scale Spectra, Absolute Value, and Mean Center.
 
 **Min/Max**
@@ -42,6 +42,6 @@ Absolute value replaces each point of the spectra matrix with its absolute value
 **Mean Center**
 In mean centering, the average spectrum of a dataset is calculated, then subtracted from each individual spectra. This results in a mean value of 0 for each spectral abscissa value. Note that Vespucci will automatically mean-center all data used in principal component analysis. Like standard normal variate normalization (which combines mean centering with scaling by the standard deviation), this method affects the interpretability of the individual spectra because their values are now weighted based on their deviation from the centroid of the spectra matrix.
 
-### Further Reading
+## Further Reading
 * [Normalization (Wikipedia)](https://en.wikipedia.org/wiki/Normalization_(statistics))
 * [Normalization (Eigenvector Research)](http://wiki.eigenvector.com/index.php?title=Advanced_Preprocessing:_Sample_Normalization)
