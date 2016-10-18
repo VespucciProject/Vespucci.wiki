@@ -75,4 +75,4 @@ Editing, Importing, and Exporting Macros
 ----------------------------------------
 ![Macro Editor](http://vespucciproject.org/Vespucci-docs/img/macroeditor.png)
 Macros can be run on the active datasets or on all datasets in the workspace.
-Macros are saved as raw .txt files. Vespucci will save macros with Unix line endings ("\n") on all platforms, which may make editing macros in Notepad on Windows difficult.
+Macros are saved as raw .txt files. Vespucci will save macros with Unix line endings ("\n") on all platforms, which may make editing macros in the "text editor" that comes with Windows difficult. Check out [Notepad++](https://notepad-plus-plus.org), [Atom](https://atom.io), [Visual Studio Code](https://code.visualstudio.com) or, if you're really serious, [Vim](http://www.vim.org/). Vespucci can load files with the wrong line endings, so it isn't really a big deal.
