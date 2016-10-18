@@ -21,7 +21,7 @@ EMF files look really spiffy in Office, especially when you make them drawing ob
 
 Choose a format supporting transparency when you intend to use the image against a non-white background.
 
-There is no compelling reason to use JPEG, GIF or BMP for this kind of image in \<current year\>, but you can if you want.
+There is no compelling reason to use JPEG, GIF or BMP for this kind of image in whatever year it is now, but you can if you want.
 
 ## Visual Options
 ### Adding Scale Bars
