@@ -4,16 +4,16 @@ Maps can be exported in the following formats:
 | Format | Type           | Transparency? | Caveats                                                  |
 |--------|----------------|---------------|----------------------------------------------------------|
 |PNG     |Lossy bitmap    | yes           |                                                          |
-|JPEG    |Lossy bitmap    | no            | generally lower quality than PNG                         |
-|GIF     |Lossy bitmap    | no            | larger than JPEG, lower quality than PNG                 |
-|TIFF    |Lossless bitmap | yes | largest file size, highest quality bitmap                          |
-|BMP     |Lossless bitmap | no  | may be preferred over TIFF for compatibility, otherwise choose TIFF|
-|SVG     |Vector          | yes | will render interpolated in some web browsers |
-|PDF     |Vector          | yes | fixed to 8.5/11 page |
-|EMF     |Vector          | yes | has artifacts if saved from non-Windows OS, only vector format supported by MS Office |
+|JPEG    |Lossy bitmap    | no            | Generally lower quality than PNG                         |
+|GIF     |Lossy bitmap    | no            | Larger than JPEG, lower quality than PNG                 |
+|TIFF    |Lossless bitmap | yes | Largest file size, highest quality bitmap                          |
+|BMP     |Lossless bitmap | no  | May be preferred over TIFF for compatibility, otherwise choose TIFF|
+|SVG     |Vector          | yes | Will render interpolated in some web browsers, not supported by MS Office|
+|PDF     |Vector          | yes | Fixed to 8.5/11 page, not supported by MS Office|
+|EMF     |Vector          | yes | Has artifacts if saved from non-Windows OS|
 
 More often than not, you should choose either PNG (smaller file size) or TIFF (higher fidelity).
-Choose a vector format when you intend to resize the image to an arbitrary size, such as make it large for a poster, but small for a presentation.
+Choose a vector format when you intend to resize the image to an arbitrary size, such as make it large for a poster, but small for a presentation. Vector formats will also allow you to edit the image in software such as Adobe Illustrator (and sometimes even Inkscape).
 Choose a format supporting transparency when you intend to use the image against a non-white background.
 
 ### Adding Scale Bars
