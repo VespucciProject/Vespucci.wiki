@@ -31,5 +31,5 @@
 
 #### Advanced Features
 - [[Macros]]
-- [[C++ API]]
+- [[C++ API|CPP-API]]
 - [[Extending Vespucci]]
