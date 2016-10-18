@@ -10,5 +10,6 @@ The following packages might prove especially useful for chemometricians writing
 * scikit-spectra
 * pandas
 * rpy2
+
 ### Installed Packages
 Vespucci comes with NumPy \<version\>. You can upgrade to a newer NumPy version.
