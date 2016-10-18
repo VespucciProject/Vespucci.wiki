@@ -1,5 +1,6 @@
 ### Saving Maps
-Maps can be exported in the following formats:
+You can save a map by selecting "Save Image As" from the File menu.
+Vespucci can export images in the following formats:
 
 | Format | Type           | Transparency? | Properties                                                               |
 |--------|----------------|---------------|--------------------------------------------------------------------------|
@@ -13,7 +14,7 @@ Maps can be exported in the following formats:
 |EMF     |Vector          | yes           | Has artifacts if saved from non-Windows OS                               |
 
 More often than not, you should choose either PNG (smaller file size) or TIFF (higher fidelity).
-Choose a vector format when you intend to resize the image to an arbitrary size, such as make it large for a poster, but small for a presentation. Vector formats will also allow you to edit the image in software such as Adobe Illustrator (and sometimes even Inkscape).
+Choose a vector format when you intend to resize the image to an arbitrary size, such as make it large for a poster, but small for a presentation. Vector formats will also allow you to edit the image in software such as Adobe Illustrator (and sometimes even Inkscape). EMF files look really spiffy in Office, especially when you make them drawing objects by selecting edit from the context menu. However, due to the fact that EMF comes from Microsoft's GDI API, support for it on non-Windows operating systems is limited. If you are using Vespucci from a non-Windows OS, there will by "stripe" artifacts on your EMF files.
 Choose a format supporting transparency when you intend to use the image against a non-white background.
 
 ### Adding Scale Bars
