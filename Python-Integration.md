@@ -1,4 +1,4 @@
-Vespucci 1.1.x will integrate a Python interpreter using the QtPython library. More information will be available as this feature is implemented.
+Vespucci 1.1.x will integrate a Python interpreter using the PythonQt library. More information will be available as this feature is implemented.
 
 ## Getting a Matrix into the Python Environment
 ## Writing Python Extensions for Vespucci
