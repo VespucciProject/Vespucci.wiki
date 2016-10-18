@@ -13,7 +13,7 @@ If for some reason, you want to mislead your readers about the precision of your
 
 ### Axes
 If you want to be able to see the x and y values of your map without moving the crosshairs, you can enable their visibility by selecting "Show Axes" from the Display menu.
-| Uninterpolated|Interpolated|
+| Axes Off|Axes On|
 | ------------- |:-------------:|
 | ![axes off](http://vespucciproject.org/Vespucci-docs/img/uninterpolated.png)| ![axes on](http://vespucciproject.org/Vespucci-docs/img/axes.png) |
 ### Color Scale Options
