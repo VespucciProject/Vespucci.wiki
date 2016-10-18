@@ -1,0 +1,1 @@
+The latest automated Windows build can be found [here](https://ci.appveyor.com/project/dpfoose/vespucci/build/artifacts)
