@@ -19,8 +19,14 @@ If you want to be able to see the x and y values of your map without moving the 
 | ![axes off](http://vespucciproject.org/Vespucci-docs/img/uninterpolated.png)| ![axes on](http://vespucciproject.org/Vespucci-docs/img/axes.png) |
 ### Color Scale Options
 #### Centering at 0
+If you are using data consisting of both positive and negative values, and are using a divergent color scheme, it is useful to center that color scale about 0. To do this, select "Center Color Scale at 0" from the Display menu.
 #### Labels
+You can add a color scale label by selecting "Add Color Scale Label" from the Display menu.
 #### Position
+Currently, the only position for the color scale is at the left of the image. In future versions, Vespucci will support placing the color scale at the top, bottom, or right of the image.
 ### Color Scheme Options
+#### Changing the Color Scheme
+You can change the color scheme of the image by selecting "Set Color Scheme" from the Display menu.
 #### Global Color Schemes
-#### Changing Color Scheme
+In each session of Vespucci, you can define, save, and load global color schemes. These schemes are scaled based on values from multiple results matrices, and are rescaled whenever a new map is created with this scheme. This feature will be completely supported by v1.0.0
+
