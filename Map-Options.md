@@ -1,4 +1,4 @@
-### Saving Maps
+## Saving Maps
 You can save a map by selecting "Save Image As" from the File menu.
 Vespucci can export images in the following formats:
 
@@ -23,6 +23,7 @@ Choose a format supporting transparency when you intend to use the image against
 
 There is no compelling reason to use JPEG, GIF or BMP for this kind of image in \<current year\>, but you can if you want.
 
+## Visual Options
 ### Adding Scale Bars
 To add a scale bar to an image, select "Add Scale Bar" from the Display menu. You will be presented with a dialog allowing you to specify the color, font, size, units and position of your scale bar. Unfortunately, you cannot undo this, but creating a map in Vespucci is trivial.
 ![Scale Bar Dialog](http://vespucciproject.org/Vespucci-docs/img/scalebardialog.png)
