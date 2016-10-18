@@ -1,4 +1,5 @@
 ### Single Band
 ### Band Ratio
 ### Concatenating Univariate Results
+You may want to [[perform multivariate analysis|Analyzing-Matrices]] on univariate results for multiple peak regions.
 ### Calculated Metrics
