@@ -1,4 +1,5 @@
-### Vespucci v1.0.0 User Manual
+### Vespucci Wiki
+#### v1.0.0-beta2
 Select one of the topics in the sidebar to learn how to use Vespucci.
 
 ### Google Groups Mailing List
