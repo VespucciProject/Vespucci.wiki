@@ -1,6 +1,6 @@
 Normalization is a processing technique used in spectral analysis. Its primary purpose is in eliminating systematic variation between spectra. It can be implemented easily through Vespucci.
 
-Frequently, you will want to perform baseline correction before normalization. To perform normalization, select Normalize/Standardize from the Processing menu.
+Frequently, you will want to perform [[baseline correction|Baseline-Correction]] before normalization. To perform normalization, select Normalize/Standardize from the Processing menu.
 
 ![Vespucci-NormalizeDialog](http://vespucciproject.org/Vespucci-docs/img/Normalize1.png)
 
