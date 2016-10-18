@@ -27,7 +27,7 @@ Vespucci also supports the schemes provided by the [QCustomPlot](http://www.qcus
 Vespucci also provides a rainbow scheme (which are [considered harmful](https://en.wikipedia.org/wiki/Considered_harmful)) that is modified to have higher values in white, rather than darker red, decreasing the possibility of very high and very low values being interpreted as similar.
 
 ### Further Reading
-[Rainbow Color Map (Still) Considered Harmful](http://ieeexplore.ieee.org/document/4118486)
-[ColorBrewer](http://colorbrewer2.org)
-[Sequential, Diverging and Qualitative Color Schemes](http://colorbrewer2.org/learnmore/schemes_full.html)
-[QCustomPlot Color Schemes](http://www.qcustomplot.com/documentation/classQCPColorGradient.html#details)
+* [Rainbow Color Map (Still) Considered Harmful](http://ieeexplore.ieee.org/document/4118486)
+* [ColorBrewer](http://colorbrewer2.org)
+* [Sequential, Diverging and Qualitative Color Schemes](http://colorbrewer2.org/learnmore/schemes_full.html)
+* [QCustomPlot Color Schemes](http://www.qcustomplot.com/documentation/classQCPColorGradient.html#details)
