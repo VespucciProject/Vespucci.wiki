@@ -7,6 +7,12 @@ If for some reason, you want to mislead your readers about the precision of your
 
 ![Uninterpolated image](http://vespucciproject.org/Vespucci-docs/img/uninterpolated.png) ![Interpolated image](http://vespucciproject.org/Vespucci-docs/img/interpolated.png)
 
+| Uninterpolated|Interpolated|
+| ------------- |:-------------:|
+| ![Uninterpolated image](http://vespucciproject.org/Vespucci-docs/img/uninterpolated.png)| ![Interpolated image](http://vespucciproject.org/Vespucci-docs/img/interpolated.png) |
+
+
+
 ### Axes
 If you want to be able to see the x and y values of your map without moving the crosshairs, you can enable their visibility by selecting "Show Axes" from the Dispaly menu.
 ### Color Scale Options
