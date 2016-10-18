@@ -1,0 +1,2 @@
+You can perform analysis on analysis results.
+If the results you wish to analyze [[belong to multiple datasets|]], your results will only be properly subsetted if the analysis was performed in the current Vespucci session.
