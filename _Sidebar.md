@@ -23,6 +23,7 @@
 - [[Vertex Component Analysis]]
 - [[Analyzing Multiple Datasets]]
 - [[Analyzing Matrices]]
+- [[Representative Spectra]]
 
 #### Imaging
 - [[Creating Spectral Maps]]
