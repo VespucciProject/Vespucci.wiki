@@ -1,5 +1,6 @@
 ### Saving Maps
 Maps can be exported in the following formats:
+
 | Format | Type           | Transparency? | Caveats                                                  |
 |--------|----------------|---------------|----------------------------------------------------------|
 |PNG     |Lossy bitmap    | yes           |                                                          |
