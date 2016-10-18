@@ -8,6 +8,8 @@ Selecting the above option allows one to select the desired operating system, af
 ### Automated Windows Builds
 The latest automated Windows build can be found [here](https://ci.appveyor.com/project/dpfoose/vespucci/build/artifacts)
 
+## "Installing" Vespucci
+Vespucci is always distributed as a portable package. There is nothing to "install". Vespucci does not modify any protected system folders or the Windows registry. Uninstalling Vespucci is as easy as deleting its folder.
 ### Windows
 If on Windows, a ZIP file will be downloaded. This file must be extracted before use. It can be extracted anywhere.
 
