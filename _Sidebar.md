@@ -1,5 +1,6 @@
 #### Getting Started
 - [[Installation]]
+- [[Latest Windows Builds]]
 - [[Tutorials]]
 - [[User Interface]]
 
@@ -32,4 +33,4 @@
 #### Advanced Features
 - [[Macros]]
 - [[C++ API|CPP-API]]
-- [[Python Integration]]
+- [[Python Integration (UPCOMING)|Python-Integration]]
