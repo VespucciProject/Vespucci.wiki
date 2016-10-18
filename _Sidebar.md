@@ -14,7 +14,7 @@
 - [[Smoothing]]
 
 #### Analysis Methods
-- [[Univariate]]
+- [[Univariate Analysis]]
 - [[k-Means Clustering]]
 - [[Hierarchical Clustering]]
 - [[Partial Least Squares]]
