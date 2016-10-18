@@ -1,4 +1,20 @@
 ### Saving Maps
+Maps can be exported in the following formats:
+| Format | Type           | Transparency? | Caveats                                                  |
+|--------|----------------|---------------|----------------------------------------------------------|
+|PNG     |Lossy bitmap    | yes           |                                                          |
+|JPEG    |Lossy bitmap    | no            | generally lower quality than PNG                         |
+|GIF     |Lossy bitmap    | no            | larger than JPEG, lower quality than PNG                 |
+|TIFF    |Lossless bitmap | yes | largest file size, highest quality bitmap                          |
+|BMP     |Lossless bitmap | no  | may be preferred over TIFF for compatibility, otherwise choose TIFF|
+|SVG     |Vector          | yes | will render interpolated in some web browsers |
+|PDF     |Vector          | yes | fixed to 8.5/11 page |
+|EMF     |Vector          | yes | has artifacts if saved from non-Windows OS, only vector format supported by MS Office |
+
+More often than not, you should choose either PNG (smaller file size) or TIFF (higher fidelity).
+Choose a vector format when you intend to resize the image to an arbitrary size, such as make it large for a poster, but small for a presentation.
+Choose a format supporting transparency when you intend to use the image against a non-white background.
+
 ### Adding Scale Bars
 To add a scale bar to an image, select "Add Scale Bar" from the Display menu. You will be presented with a dialog allowing you to specify the color, font, size, units and position of your scale bar. Unfortunately, you cannot undo this, but creating a map in Vespucci is trivial.
 ![Scale Bar Dialog](http://vespucciproject.org/Vespucci-docs/img/scalebardialog.png)
