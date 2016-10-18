@@ -6,7 +6,7 @@ To create an image, highlight a mappable matrix, then select "Create Color Map" 
 If your data consists of more than one column, you can select the column from which the map is produced (for instance, if you want to map scores for the second principal component score, then you would select column 2 for the principal component scores matrix). You can also select which color scheme to use, and you have the option to invert the color scheme so that higher values are darker rather than lighter.
 
 The resulting map can then be viewed by double clicking its name in the dataset explorer, elevating the map viewer:
-![Map viewer](http://vespucciproject.org/Vespucci-docs/img/mapviwer.png)
+![Map viewer](http://vespucciproject.org/Vespucci-docs/img/mapviewer.png)
 The red crosshairs can be moved using the arrow keys, WASD, or HJKL. When the crosshairs are moved, a transient plot of the spectrum under the crosshairs is produced in the plot viewer. Pressing space or enter will create a permanent plot of the spectrum under the crosshairs in the plot viewer.
 
 ### Color Schemes
