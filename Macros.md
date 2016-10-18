@@ -1,18 +1,18 @@
 The Vespucci macro system allows for the automation and reproduction of common processing and analysis techniques. Analysis methods can only be applied to one dataset.
 
-## Dataset History 
+### Dataset History 
 ![History Viewer](http://vespucciproject.org/Vespucci-docs/img/historyviewer.png)
 
 The history of operations performed on the active dataset is displayed in the History Viewer. This can be accessed from the Window menu in the menu bar.
 
-## Macro Language
+### Macro Language
 The names of Vespucci macro commands mirror those of the [VespucciDataset](http://vespucciproject.org/Vespucci-docs/doxygen/class_vespucci_dataset.html) class in the C++ API.
 In the list of valid commands below, the parameters are preceeded by their types. *UInt* refers to an unsigned integer, *Int* refers to a signed integer, *String* refers to a string (an array of characters), *Bool* refers to a boolean value (either true or false), and *Double* refers to a double-precision floating point number (a real, rational number that may or may not be an integer). Presenting a function with an invalid type will prevent the entire macro from executing. If a macro function call is incorrect, a dialog box will explain which parameter of which line is incorrect.
 
-### Macro Syntax
+#### Macro Syntax
 Each line must consist of one function call. Lines are not ended in semicolons. Commas separate parameters.
 
-### Normalization
+#### Normalization
 
 ```
 MinMaxNormalize()
@@ -24,7 +24,7 @@ PeakIntensityNormalize(Double lower, Double upper)
 Scale(Double a)
 ```
 
-### Smoothing
+#### Smoothing
 
 
 ```
@@ -34,7 +34,7 @@ LinearMovingAverage(UInt windowSize)
 ```
 
 
-### Baseline
+#### Baseline
 
 
 ```
@@ -43,7 +43,7 @@ IModPolyBaseline(UInt polyOrder, UInt maxIterations, Double threshold)
 ```
 
 
-### Other pre-processing
+#### Other pre-processing
 
 ```
 QUIC_SVD(Double alpha)
@@ -60,7 +60,7 @@ RemoveClippedSpectra(Double threshold)
 RemoveFlatSpectra(Double threshold)
 ```
 
-### Analysis
+#### Analysis
 
 ```
 Univariate(String name, Double min, Double max, UInt searchWindow)
