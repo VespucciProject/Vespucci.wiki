@@ -1,5 +1,5 @@
 ### Vespucci v1.0.0 User Manual
-Select one of the topics on the left to learn how to use Vespucci.
+Select one of the topics in the sidebar to learn how to use Vespucci.
 
 ### Google Groups Mailing List
 To get help using Vespucci, please join the Google Groups mailing list below:
