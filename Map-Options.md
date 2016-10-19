@@ -42,7 +42,12 @@ If you want to be able to see the x and y values of your map without moving the 
 | ![axes off](http://vespucciproject.org/Vespucci-docs/img/uninterpolated.png)| ![axes on](http://vespucciproject.org/Vespucci-docs/img/axes.png) |
 ### Color Scale Options
 #### Centering at 0
-If you are using data consisting of both positive and negative values, and are using a divergent color scheme, it is useful to center that color scale about 0. To do this, select "Center Color Scale at 0" from the Display menu.
+If you are using data consisting of both positive and negative values, and are using a divergent color scheme, it is useful (and more visually honest) to center that color scale about 0. To do this, select "Center Color Scale at 0" from the Display menu.
+
+| Uncentered|Centered|
+| ------------- |:-------------:|
+| ![axes off](http://vespucciproject.org/Vespucci-docs/img/centeredbefore.png)| ![axes on](http://vespucciproject.org/Vespucci-docs/img/centeredafter.png) |
+
 #### Labels
 You can add a color scale label by selecting "Add Color Scale Label" from the Display menu.
 #### Position
