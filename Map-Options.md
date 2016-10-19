@@ -46,7 +46,7 @@ If you are using data consisting of both positive and negative values, and are u
 
 | Uncentered|Centered|
 | ------------- |:-------------:|
-| ![axes off](http://vespucciproject.org/Vespucci-docs/img/centeredbefore.png)| ![axes on](http://vespucciproject.org/Vespucci-docs/img/centeredafter.png) |
+| ![uncentered](http://vespucciproject.org/Vespucci-docs/img/centerbefore.png)| ![centered](http://vespucciproject.org/Vespucci-docs/img/centerafter.png) |
 
 #### Labels
 You can add a color scale label by selecting "Add Color Scale Label" from the Display menu.
