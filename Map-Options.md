@@ -56,5 +56,5 @@ Currently, the only position for the color scale is at the left of the image. In
 #### Changing the Color Scheme
 You can change the color scheme of the image by selecting "Set Color Scheme" from the Display menu.
 #### Global Color Schemes
-In each session of Vespucci, you can define, save, and load global color schemes. These schemes are scaled based on values from multiple results matrices, and are rescaled whenever a new map is created with this scheme. This feature will be completely supported by v1.0.0
+In each session of Vespucci, you can define global color schemes, which will update whenever applied to a new map. You can access global schemes from the main window under Tools->Global Color Schemes.
 
