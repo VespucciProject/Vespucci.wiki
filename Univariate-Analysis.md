@@ -1,7 +1,7 @@
 ## Single Band
 ## Band Ratio
 ## Concatenating Univariate Results
-You may want to [[perform multivariate analysis|Analyzing-Matrices]] on univariate results for multiple peak regions. You can do this by concatenating multiple univariate analysis results together.
+You may want to [[perform multivariate analysis|Analyzing-Matrices]] on univariate results for multiple peak regions. You can do this by concatenating multiple univariate analysis results together. For each metric, the columns will be in alphabetical order of the selected univariate results names.
 ## Calculated Metrics
 | Metric                                    | Description                                                                                                                                        |
 |-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
