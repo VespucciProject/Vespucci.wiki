@@ -10,7 +10,7 @@ Vespucci can export images in the following formats:
 |TIFF    |Lossless bitmap | yes           | Largest file size, highest quality bitmap                                |
 |BMP     |Lossless bitmap | no            | May be preferred over TIFF for compatibility, otherwise choose TIFF      |
 |SVG     |Vector          | yes           | Will render interpolated in some web browsers, not supported by MS Office|
-|PDF     |Vector          | yes           | Fixed to Letter-sized page, not supported by MS Office                         |
+|PDF     |Vector          | yes           | Fixed to Letter-sized page, not supported by MS Office                   |
 |EMF     |Vector          | yes           | Has artifacts if saved from non-Windows OS                               |
 
 More often than not, you should choose either PNG (smaller file size) or TIFF (higher fidelity).
