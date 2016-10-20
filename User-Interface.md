@@ -97,11 +97,11 @@ The spectrum editor contains each spectra in the dataset, organized according to
 
 The three buttons at the bottom of the page are:
 
-**Delete Spectrum** - this deletes the selected spectrum. Be warned--if this is done, the data cannot be mapped because of a missing location in the map.
+**Delete Spectrum (*eraser*)** - this deletes the selected spectrum. Be warned--if this is done, the data cannot be mapped because of a missing location in the map.
 
-**Zero Spectrum** - this replaces all data in the spectrum with 0. This allows for mapping to be done afterwards.
+**Zero Spectrum (*Ø*)** - this replaces all data in the spectrum with 0. This allows for mapping to be done afterwards.
 
-**Export Spectrum** - this allows one to export a single spectrum, through Vespucci, in standard file types (.csv, .txt).
+**Export Spectrum (*disk*)** - this allows one to export a single spectrum, through Vespucci, in standard file types (.csv, .txt).
 
 The "Keep in Plot Viewer" checkbox keeps a previous spectrum in the plot viewer when a new one is selected. This option requires another option (covered in the appropriate section) in the Plot Viewer to work correctly.
 
