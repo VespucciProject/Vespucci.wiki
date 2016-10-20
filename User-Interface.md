@@ -75,7 +75,7 @@ The toolbar contains 8 elements, described below.
 
 **Import Dataset (*page with arrow*)** - imports a single dataset. This is described in more detail on the [[Importing Data]] page.
 
-**Import Multiple Spectra (*pages with arrow*)** - imports multiple "point spectra" datasets. This is described in more detail on the [[Importing-Data]] page.
+**Import Multiple Spectra (*pages with arrow*)** - imports multiple "point spectra" into a single dataset. This is described in more detail on the [[Importing-Data]] page.
 
 **Close Dataset (*X*)** - closes the current dataset.
 
