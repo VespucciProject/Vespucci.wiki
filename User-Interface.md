@@ -38,25 +38,25 @@ The menu bar contains 8 elements.
 
 **Dataset** - this contains straightforward commands regarding a single dataset. 
 
-"New Composite Dataset" allows one to combine datasets into a new dataset (spectra can be concatenated, or averaged together).
+* "New Composite Dataset" allows one to combine datasets into a new dataset (spectra can be concatenated, or averaged together).
 
-"New Dataset From Matrix" allows one to select individual elements of an analysis, and then form a new dataset from that (as an example, selecting a single cluster assignment from a k-means analysis to form a dataset).
+* "New Dataset From Matrix" allows one to select individual elements of an analysis, and then form a new dataset from that (as an example, selecting a single cluster assignment from a k-means analysis to form a dataset).
 
 
 **Matrix** - this contains options for manipulating specific matrices within the dataset.
 
-"Analyze" allows one to perform several multivariate analyses on a single matrix, rather than an entire dataset.
+* "Analyze" allows one to perform several multivariate analyses on a single matrix, rather than an entire dataset.
 
-"Transform" allows one to perform a simple transform operation on a single matrix.
+* "Transform" allows one to perform a simple transform operation on a single matrix.
 
 
 **Processing** - this contains commands for dataset manipulation such as baseline correction or normalization. Refer to [[Smoothing]], [[Baseline Correction]] and [[Normalization]] for more information.
 
 **Analysis** - this contains commands for extrapolating information from the dataset, such as k-means cluster analysis or a univariate analysis.
 
-"Calculate Representative Spectrum" creates a single spectrum based off of all others in the dataset. Each wavenumber value can be determined in two different ways: by taking the average of each spectrum's wavenumber value, and by taking the median of of each spectrum's wavenumber value. Additionally, each spectrum will be compared to the representative spectrum (based on a selected distance metric) to find the one most similar to the representative spectrum. See [[Representative Spectrum]]
+* "Calculate Representative Spectrum" creates a single spectrum based off of all others in the dataset. Each wavenumber value can be determined in two different ways: by taking the average of each spectrum's wavenumber value, and by taking the median of of each spectrum's wavenumber value. Additionally, each spectrum will be compared to the representative spectrum (based on a selected distance metric) to find the one most similar to the representative spectrum. See [[Representative Spectrum]]
 
-"On Multiple Datasets" performs an analysis on multiple datasets. This temporarily concatenates the datasets to perform an analysis, giving combined results. The results are then separated out for each dataset, giving results specific to an individual dataset which incorporated the entire group of datasets in the analysis. See [[Analyzing Multiple Datasets]]
+* "On Multiple Datasets" performs an analysis on multiple datasets. This temporarily concatenates the datasets to perform an analysis, giving combined results. The results are then separated out for each dataset, giving results specific to an individual dataset which incorporated the entire group of datasets in the analysis. See [[Analyzing Multiple Datasets]]
 
 **Tools** - this contains simple settings for Vespucci.
 
