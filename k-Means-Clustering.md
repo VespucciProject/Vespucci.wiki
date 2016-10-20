@@ -1,5 +1,13 @@
+
 ## Distance Metrics
+Vespucci supports the following distance metrics for *k*-means clustering
+* [Squared Euclidean](https://en.wikipedia.org/wiki/Euclidean_distance#Squared_Euclidean_distance)
+* [Euclidean](https://en.wikipedia.org/wiki/Euclidean_distance)
+* [Chebyshev](https://en.wikipedia.org/wiki/Chebyshev_distance)
+* [Manhattan](https://en.wikipedia.org/wiki/Taxicab_geometry)
+
 ## Initialization Methods
+Vespucci supports the following initialization methods, which are used to select the initial centroids for the *k*-means algorithm.
 |Method|Description|
 |------|-----------|
 |Sample Initialization (Forgy)|Select *k* spectra at random to serve as initial centroids |
