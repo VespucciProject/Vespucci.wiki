@@ -26,9 +26,10 @@
 - [[Analyzing Matrices]]
 - [[Representative Spectra]]
 
-#### Imaging
+#### Plotting and Imaging
 - [[Creating Spectral Maps]]
 - [[Map Options]]
+- [[Creating Plots]]
 
 #### Advanced Features
 - [[Macros]]
