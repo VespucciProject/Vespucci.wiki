@@ -85,8 +85,7 @@ The toolbar contains 8 elements, described below.
 
 **Info** - gives various info about the selected matrix:
 
-
-![Object Info](http://vespucciproject.org/Vespucci-docs/img/objectinfo.png|height=300)
+<img src="http://vespucciproject.org/Vespucci-docs/img/objectinfo.png" alt="Object Info" height="300px">
 
 ## Dataset Navigator
 
