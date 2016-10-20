@@ -84,6 +84,7 @@ The toolbar contains 8 elements, described below.
 **Create Color Map** - creates a map of the matrix elements. This can only be done if the number of elements is the same as the x and y values. See also [[Creating Spectral Maps]].
 
 **Info** - gives various info about the selected matrix:
+
 |Object info window|
 |------------------|
 |![Object Info](http://vespucciproject.org/Vespucci-docs/img/objectinfo.png)|
