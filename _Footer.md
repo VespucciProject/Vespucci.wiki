@@ -1,1 +1,1 @@
-©2016 [Vespucci Project](http://vespucciproject.org) @ [Wright State University](http://wright.edu)
+© 2016 [Vespucci Project](http://vespucciproject.org) @ [Wright State University](http://wright.edu)
