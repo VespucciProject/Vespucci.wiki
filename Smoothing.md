@@ -6,7 +6,7 @@ Using a window size of three, and ignoring the endpoints for now: the median of 
 
 There are various ways of dealing with the endpoints. One is to "extend" them out with the same values. Another is to decrease the window size of the median filter. Yet another is to not adjust them at all, leaving them the same.
 
-Using the first method will give a spectrum of 13331. Using the second will give a spectrum of 23332. And using the third will give a spectrum of 13331 again. With such a small spectrum size, the differences are almost insignificant. However, for a more realistic spectrum they become more noticeable. None of these methods are inherently better than another; all have benefits and drawbacks. One should also remember that this only refers to the endpoints, not the center of a spectrum. Vespucci uses the first/second/third method.
+Using the first method will give a spectrum of 13331. Using the second will give a spectrum of 23332. And using the third will give a spectrum of 13331 again. With such a small spectrum size, the differences are almost insignificant. However, for a more realistic spectrum they become more noticeable. None of these methods are inherently better than another; all have benefits and drawbacks. One should also remember that this only refers to the endpoints, not the center of a spectrum. Thus it's effect really isn't all that significant. Vespucci uses the first/second/third method.
 
 ### Savitzky-Golay
 ### Linear Moving Average
