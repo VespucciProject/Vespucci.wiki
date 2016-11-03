@@ -13,3 +13,5 @@ Using the first method will give a spectrum of 13331. Using the second will give
 ### Truncated SVD Denoise
 ### QUIC-SVD Denoise
 ### Further Reading
+
+[An Overview of Median and Stack Filtering](http://rd.springer.com/article/10.1007%2FBF01189220) by Moncef Gabbouj, Edward J. Coyle, & Neal C. Gallagher Jr.
