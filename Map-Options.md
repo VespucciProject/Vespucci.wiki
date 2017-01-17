@@ -33,7 +33,8 @@ If, for some reason, you want to mislead your readers about the precision of you
 | Uninterpolated|Interpolated|
 | ------------- |:-------------:|
 | ![Uninterpolated image](http://vespucciproject.org/Vespucci-docs/img/uninterpolated.png)| ![Interpolated image](http://vespucciproject.org/Vespucci-docs/img/interpolated.png) |
-
+### Axis Rectangle Size
+You can set the axis rectangle (the actual "map" without the color scale or axis labels) to a fixed size in pixels, inches or centimeters by selecting "Set Size" from the Display menu.
 ### Axes
 If you want to be able to see the x and y values of your map without moving the crosshairs, you can enable their visibility by selecting "Show Axes" from the Display menu.
 
