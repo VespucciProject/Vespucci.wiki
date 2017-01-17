@@ -18,3 +18,6 @@ You may want to [[perform multivariate analysis|Analyzing-Matrices]] on univaria
 |Peak Centers                               |The abscissa value of the local maxima the specified region                                                                                         |
 |Peak Intensities                           |The local maxima the specified region                                                                                                               |
 |Total Area                                 |The trapezoidal sums of the specified region                                                                                                        |
+
+## "Under the Hood"
+Univariate analysis is implemented in in [quantification.cpp](https://github.com/VespucciProject/Vespucci/blob/master/VespucciLibrary/src/Math/Quantification/quantification.cpp). The "empirical" method is implemented in Vespucci::Math::Quantification::QuantifyPeakMat, the "region statistics" method is implemented in Vespucci::Math::Quantification::PeakStatistics
