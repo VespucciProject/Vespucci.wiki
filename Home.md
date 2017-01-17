@@ -1,5 +1,5 @@
 ## Vespucci Wiki
-### v1.0.0-beta2
+### v1.0.0-beta3
 Select one of the topics in the sidebar to learn how to use Vespucci.
 
 ## Google Groups Mailing List
