@@ -8,6 +8,7 @@ Vespucci supports the following distance metrics for *k*-means clustering
 
 ## Initialization Methods
 Vespucci supports the following initialization methods, which are used to select the initial centroids for the *k*-means algorithm.
+
 |Method|Description|
 |------|-----------|
 |Sample Initialization (Forgy)|Select *k* spectra at random to serve as initial centroids |
